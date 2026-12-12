@@ -3,7 +3,7 @@
   "name": "io.tinyworks/tinyworks",
   "title": "Tinyworks",
   "description": "Build, preview, host, and run business websites with forms, bookings, live data, and Stripe.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://tinyworks.io/mcp/",
   "icons": [
     {
