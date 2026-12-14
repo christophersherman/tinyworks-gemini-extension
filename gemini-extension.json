@@ -1,7 +1,7 @@
 {
   "name": "tinyworks",
   "version": "1.0.1",
-  "description": "Build, preview, host, and run real business websites (forms, bookings, live data, email, Stripe checkout) on Cloudflare's edge from Gemini CLI over Remote MCP.",
+  "description": "Publish websites or add forms, file requests, email and public tables to an existing site.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "tinyworks": {
